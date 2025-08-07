@@ -13,6 +13,7 @@ public class HandlingRightclickButton {
 
 	public static void main(String[] args) throws InterruptedException {
 		//launch the browser
+		//launch the browser
 				WebDriver driver = new EdgeDriver();
 				//maximize the window
 				driver.manage().window().maximize();
@@ -40,3 +41,4 @@ public class HandlingRightclickButton {
 	}
 
 }
+
